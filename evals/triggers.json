@@ -1,0 +1,23 @@
+{
+  "should_trigger": [
+    "I committed my .env with a real openai key last week, what do I do",
+    "run gitleaks over all my repos and tell me what's real",
+    "there's a .env.production and a .env.bak sitting in my project folders, deal with them properly",
+    "stop me or an agent from running prisma migrate against production from my laptop",
+    "add zod env validation so a missing variable fails the build instead of production",
+    "where should secrets live for a vercel app with neon and upstash, and how do I get them locally",
+    "rotate the database password without downtime",
+    "our env vars are out of sync between vercel, github actions and my .env.local",
+    "my ios signing keys and p12 are in my home folder, what should I do with them"
+  ],
+  "should_not_trigger": [
+    "previews use the production database, separate them",
+    "add better-auth email and password login",
+    "clean up docker images and old worktrees",
+    "set up CI that runs lint and tests",
+    "configure CORS for the API",
+    "audit my whole hosting setup across providers",
+    "encrypt user data at rest in the app",
+    "set up a staging environment"
+  ]
+}

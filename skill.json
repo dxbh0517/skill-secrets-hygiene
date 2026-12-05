@@ -1,0 +1,30 @@
+{
+  "name": "secrets-hygiene",
+  "title": "Secrets Hygiene",
+  "tagline": "One home per secret, env validation, production guards for local tools, scanning and rotation.",
+  "category": "ops",
+  "version": "1.0.0",
+  "harnesses": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "t3-code"
+  ],
+  "requires": [
+    "git",
+    "sh",
+    "gitleaks (optional)"
+  ],
+  "works_with": [
+    "quality-gates",
+    "environment-model",
+    "workspace-cleanup"
+  ],
+  "triggers": [
+    "rotate this key",
+    "I committed a secret",
+    "run gitleaks",
+    "add env validation",
+    "stop migrating prod from my laptop"
+  ]
+}
